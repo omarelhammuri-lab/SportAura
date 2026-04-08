@@ -1,0 +1,69 @@
+{
+  "expo": {
+    "name": "Sportaura",
+    "slug": "sportaura",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "scheme": "sportaura",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#081F0D",
+      "resizeMode": "contain"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "ae.sportaura.app",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Sportaura uses your camera to scan QR codes for check-in.",
+        "NSCalendarsUsageDescription": "Sportaura can add your bookings to your calendar."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#081F0D"
+      },
+      "package": "ae.sportaura.app",
+      "permissions": ["CAMERA", "READ_CALENDAR", "WRITE_CALENDAR"]
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static",
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-font",
+      "expo-notifications",
+      [
+        "expo-calendar",
+        { "calendarPermission": "Sportaura needs access to your calendar to add bookings." }
+      ],
+      [
+        "@stripe/stripe-react-native",
+        {
+          "merchantIdentifier": "merchant.ae.sportaura",
+          "enableGooglePay": true
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "router": {
+        "origin": false
+      },
+      "eas": {
+        "projectId": "sportaura-mvp"
+      }
+    },
+    "updates": {
+      "url": "https://u.expo.dev/sportaura-mvp"
+    },
+    "runtimeVersion": {
+      "policy": "appVersion"
+    }
+  }
+}
