@@ -13,7 +13,8 @@
     "test": "vitest run",
     "test:watch": "vitest",
     "import": "tsx src/cli/index.ts import",
-    "simulate": "tsx src/cli/index.ts simulate"
+    "simulate": "tsx src/cli/index.ts simulate",
+    "states": "tsx src/cli/states.ts"
   },
   "dependencies": {
     "exceljs": "^4.4.0",
@@ -22,6 +23,7 @@
   },
   "devDependencies": {
     "@types/node": "^22.10.0",
+    "playwright": "^1.61.1",
     "tsx": "^4.19.2",
     "typescript": "^5.7.2",
     "vitest": "^2.1.8"

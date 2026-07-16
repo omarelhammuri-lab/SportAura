@@ -21,8 +21,19 @@ and [`ARCHITECTURE.md`](./ARCHITECTURE.md) for the target system.
   identities the dynamic model must satisfy.
 - **Honest boundaries** — the dynamic monthly cash cascade (total inflows/
   outflows, the six-month closing series, engine-adjusted OPEX, MTL II headroom)
-  is not yet ported. It *throws* rather than returning a plausible-but-unverified
-  number, and its target values are visible in the test runner as `todo`.
+  is not yet ported to pure TS. It *throws* rather than returning a
+  plausible-but-unverified number, and its target values are visible in the test
+  runner as `todo`.
+
+## Phase 1b (in progress) — the engine, pinned
+
+Before hand-porting the ~1,500-line legacy model, it is pinned as an executable
+**oracle** (`src/oracle`): a headless Playwright harness that drives the real
+`cf_inner.html` and extracts a typed, schema-validated state. `npm run states`
+regenerates `states.json` deterministically (replacing the chat-ops rebuild), and
+`test/oracle.golden.test.ts` proves the oracle reproduces the golden master
+field-for-field. The pure-TS port is then developed slice-by-slice against this
+live reference. See [`ROADMAP.md`](./ROADMAP.md).
 
 ## Quickstart
 
@@ -30,8 +41,9 @@ and [`ARCHITECTURE.md`](./ARCHITECTURE.md) for the target system.
 cd remat
 npm install
 npm run typecheck     # tsc --noEmit
-npm test              # vitest: 31 pass, 6 todo (the pending Phase-1b cascade)
-npm run simulate      # run the engine against the bundled fixtures
+npm test              # vitest: 45 pass, 6 todo (14 oracle tests need Chromium; else skipped)
+npm run simulate      # run the Phase-1 projection against the bundled fixtures
+npm run states        # regenerate states.json via the headless oracle (needs Chromium)
 ```
 
 `npm run import -- <Scenario_Inputs.xlsx> <PnL_Inputs.xlsx>` prints the validated
@@ -45,11 +57,12 @@ remat/
 │   ├── model/     # Zod schemas + types: inputs (CF, P&L) and outputs (states)
 │   ├── io/        # ExcelJS importers (replace the parsing half of apply_*_inputs.py)
 │   ├── engine/    # cash-flow projection + P&L aggregation (the crown jewel)
-│   └── cli/       # terminal entry point
+│   ├── oracle/    # headless harness pinning the legacy engine (Phase 1b reference)
+│   └── cli/       # terminal entry points (import · simulate · states)
 ├── test/
 │   ├── fixtures/  # real workbooks, golden states.json, ground-truth parses
-│   └── *.test.ts  # importer parity, engine golden-master, invariants
-└── legacy/        # the original Python pipeline, kept for reference during the port
+│   └── *.test.ts  # importer parity, engine golden-master, oracle characterization
+└── legacy/        # original Python pipeline + engine HTML, kept for the port
 ```
 
 ## Why this shape

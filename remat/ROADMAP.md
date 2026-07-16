@@ -19,10 +19,30 @@ allowed to return a value. Scenario naming is locked — A = Worst, B = Realisti
       encoded and tested.
 - [x] Known-delta registry (e.g. New Initiatives 9.1→9) tracked, not hidden.
 
-## Phase 1b — Dynamic cash-flow cascade (next)
+## Phase 1b — Dynamic cash-flow cascade (in progress)
 
-Port, formula by formula from `legacy/` + the minified `cf_inner.html`, each gated
-by the `it.todo` targets already written in `test/engine.golden.test.ts`:
+### Characterization oracle ✅
+
+Before re-deriving the ~1,500-line model by hand, the legacy engine is pinned as
+an executable reference:
+
+- [x] Headless oracle (`src/oracle`) drives the real `cf_inner.html` via Playwright
+      and extracts a typed, schema-validated `ScenarioState` (same field
+      expressions as the legacy `extract_states.py`).
+- [x] `npm run states` regenerates `states.json` deterministically — replacing the
+      chat-ops rebuild with a program.
+- [x] Characterization test (`test/oracle.golden.test.ts`) proves the oracle
+      reproduces the golden master field-for-field for A & B (waterfall, monthly,
+      OPEX, CAPEX, MTL II). Gated on Chromium; skipped where unavailable.
+
+This makes the engine runnable as software today and gives the pure-TS port a live
+reference for unlimited inputs.
+
+### Pure-TS port (next)
+
+Port, formula by formula from `legacy/engine/cf_inner.html` (`calcMonthly` +
+`buildRows`), each verified against the oracle and gated by the `it.todo` targets
+in `test/engine.golden.test.ts`:
 
 - [ ] Total inflows (`inn`) — collections cascade incl. ODA-Municipal baseline.
 - [ ] Total outflows (`out`) — CoR + engine-adjusted OPEX + cash-financed CAPEX +
