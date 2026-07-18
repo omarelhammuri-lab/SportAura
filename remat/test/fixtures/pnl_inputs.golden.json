@@ -1,0 +1,211 @@
+{
+  "scenario": "s3",
+  "oda": {
+    "h2coll": 879.0,
+    "magWaiver": false,
+    "magStart": 7,
+    "spvG": 0.0,
+    "blWaiver": false,
+    "blStart": 7
+  },
+  "mob": {
+    "target": true,
+    "gross": 57.16,
+    "partner": 47.28,
+    "indirect": 11.0,
+    "amanah": 70.0
+  },
+  "engD": {
+    "fillREM": 1,
+    "fillMUT": 0.9,
+    "fillMOB": 1,
+    "cphREM": null,
+    "cphMUT": 51,
+    "cphMOB": null,
+    "psvcLag": 7,
+    "psvcSpread": 6,
+    "psvcConv": 1,
+    "mktLag": 7,
+    "mktSpread": 3,
+    "mktConv": 1,
+    "mth": {
+      "sal": "per",
+      "ga": "bud",
+      "profsvc": "pipe",
+      "it": "subs",
+      "mkt": "pipe",
+      "comm": "full"
+    },
+    "wTrain": 0.25,
+    "wOut": 0,
+    "wIT": 0.3,
+    "wMkt": 0.25,
+    "commSep": 6.5,
+    "commDec": 6.4,
+    "odanConv": 0.5,
+    "muthRamp": 0,
+    "muthGo": 0.25,
+    "dtscW": 0.25,
+    "ensvW": 0.5,
+    "mobiRamp": 0,
+    "mliGo": 1,
+    "bpGo": 0.5,
+    "bpLaunch": 10,
+    "rMuth": 1.2959,
+    "rDtsc": 0.88,
+    "rEnsv": 0.909,
+    "rMobi": 0.891,
+    "wBpCor": 1
+  },
+  "opexS3": {
+    "sal": null,
+    "rent": null,
+    "ga": null,
+    "profsvc": null,
+    "it": null,
+    "mkt": null,
+    "comm": null
+  },
+  "scn": {
+    "odam": {
+      "s1": {
+        "rev": 576.06,
+        "cor": 403.2
+      },
+      "s2": {
+        "rev": 575.34,
+        "cor": 457.57
+      },
+      "s3": {
+        "rev": 576.06,
+        "cor": 454.38
+      }
+    },
+    "odan": {
+      "s1": {
+        "rev": 293.9,
+        "cor": 217.28
+      },
+      "s2": {
+        "rev": 59.5,
+        "cor": 35.7
+      },
+      "s3": {
+        "rev": 293.9,
+        "cor": 176.34
+      }
+    },
+    "muth": {
+      "s1": {
+        "rev": 175.62,
+        "cor": 129.84
+      },
+      "s2": {
+        "rev": 7.28,
+        "cor": 48.8
+      },
+      "s3": {
+        "rev": 10.92,
+        "cor": 13.8
+      }
+    },
+    "dtsc": {
+      "s1": {
+        "rev": 159.42,
+        "cor": 144.36
+      },
+      "s2": {
+        "rev": 23.24,
+        "cor": 26.91
+      },
+      "s3": {
+        "rev": 57.283,
+        "cor": 68.74
+      }
+    },
+    "ensv": {
+      "s1": {
+        "rev": 206.04,
+        "cor": 187.32
+      },
+      "s2": {
+        "rev": 20.46,
+        "cor": 31.55
+      },
+      "s3": {
+        "rev": 120,
+        "cor": 96
+      }
+    },
+    "mobi": {
+      "s1": {
+        "rev": 116.36,
+        "cor": 101.79
+      },
+      "s2": {
+        "rev": 20.88,
+        "cor": 18.67
+      },
+      "s3": {
+        "rev": 36.28,
+        "cor": 32.75
+      }
+    },
+    "mli": {
+      "s1": {
+        "rev": 14.3,
+        "cor": 0
+      },
+      "s2": {
+        "rev": 14.3,
+        "cor": 0
+      },
+      "s3": {
+        "rev": 28.6,
+        "cor": 0
+      }
+    },
+    "ps": {
+      "s1": {
+        "rev": 1.89,
+        "cor": 0
+      },
+      "s2": {
+        "rev": 0,
+        "cor": 0
+      },
+      "s3": {
+        "rev": 1.89,
+        "cor": 1.134
+      }
+    },
+    "bp": {
+      "s1": {
+        "rev": 30.36,
+        "cor": 65.78
+      },
+      "s2": {
+        "rev": 0,
+        "cor": 3.03
+      },
+      "s3": {
+        "rev": 30.4,
+        "cor": 42
+      }
+    },
+    "resaa": {
+      "s1": {
+        "rev": 0,
+        "cor": 0
+      },
+      "s2": {
+        "rev": 0,
+        "cor": 0
+      },
+      "s3": {
+        "rev": 0,
+        "cor": 0
+      }
+    }
+  }
+}

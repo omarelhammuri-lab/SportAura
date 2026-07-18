@@ -1,0 +1,152 @@
+{
+  "A": {
+    "label": "Scenario A · Worst Case",
+    "sub": "full spending per approved budget",
+    "rev": {
+      "odan": 0.0,
+      "muth": 0.0,
+      "dtsc": 0.0,
+      "mobi": 0.0,
+      "bpne": 0.0,
+      "ps": 0.0,
+      "mli": 29.0
+    },
+    "cor": {
+      "oda": 0.0,
+      "odan": 0.0,
+      "muth": 80.0,
+      "dtsc": 70.0,
+      "mobi": 0.0,
+      "bp": 60.0
+    },
+    "opex": {
+      "sal": 99.0,
+      "profsvc": 58.0,
+      "rent": 33.0,
+      "it": 10.0,
+      "ga": 24.0,
+      "mkt": 29.0,
+      "comm": 20.0
+    },
+    "capex": {
+      "adv": {
+        "value": 30.0,
+        "financing": "cash"
+      },
+      "mob": {
+        "value": 50.0,
+        "financing": "mtl2"
+      },
+      "mut": {
+        "value": 28.0,
+        "financing": "mtl2"
+      },
+      "oda": {
+        "value": 15.0,
+        "financing": "mtl2"
+      },
+      "it": {
+        "value": 13.0,
+        "financing": "stl2"
+      },
+      "newin": {
+        "value": 9.1,
+        "financing": "cash"
+      },
+      "bp": {
+        "value": 5.0,
+        "financing": "cash"
+      },
+      "mbd": {
+        "value": 0.0,
+        "financing": "cash"
+      },
+      "lv": {
+        "value": 56.0,
+        "financing": "mtl1"
+      }
+    },
+    "uccc": {
+      "value": 56.2,
+      "financing": "cash"
+    },
+    "amanah": {
+      "h2Total": 271.0,
+      "stl2": 190.0,
+      "cash": 81.0,
+      "month": "Nov",
+      "settlePct": 100.0
+    }
+  },
+  "B": {
+    "label": "Scenario B · Realistic Case",
+    "sub": "business-validated plan",
+    "rev": {
+      "odan": 50.0,
+      "muth": 11.0,
+      "dtsc": 20.0,
+      "mobi": 0.0,
+      "bpne": 5.0,
+      "ps": 0.0,
+      "mli": 29.0
+    },
+    "cor": {
+      "oda": 0.0,
+      "odan": 0.0,
+      "muth": 50.0,
+      "dtsc": 30.0,
+      "mobi": 0.0,
+      "bp": 30.0
+    },
+    "opex": null,
+    "capex": {
+      "adv": {
+        "value": 20.0,
+        "financing": "cash"
+      },
+      "mob": {
+        "value": 30.0,
+        "financing": "mtl2"
+      },
+      "mut": {
+        "value": 3.0,
+        "financing": "mtl2"
+      },
+      "oda": {
+        "value": 11.0,
+        "financing": "mtl2"
+      },
+      "it": {
+        "value": 10.0,
+        "financing": "stl2"
+      },
+      "newin": {
+        "value": 9.0,
+        "financing": "cash"
+      },
+      "bp": {
+        "value": 0.0,
+        "financing": "cash"
+      },
+      "mbd": {
+        "value": 0.0,
+        "financing": "cash"
+      },
+      "lv": {
+        "value": 56.0,
+        "financing": "mtl1"
+      }
+    },
+    "uccc": {
+      "value": 5.0,
+      "financing": "cash"
+    },
+    "amanah": {
+      "h2Total": 271.0,
+      "stl2": 190.0,
+      "cash": 81.0,
+      "month": "Nov",
+      "settlePct": 100.0
+    }
+  }
+}
